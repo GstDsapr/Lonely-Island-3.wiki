@@ -1,11 +1,20 @@
 Modpack added custom world generations. The following describes details of the world generations. Also, these world generations are all according to mineral veins 
+<details>
+    <summary>目录</summary>
+
+* [Normal Veins](#Normal-Veins)
+    * [Nether](#Nether)
+* [Associated Veins](#Associated-Veins)
+    * [Nether](#Nether-1)
+</details>
+
 ## Normal Veins
 The following veins all include only one type of block
 ### Nether
 Block|Spawn Size|Spawn Tries|Height|Block Replaced
 :-:|:-:|:-:|:-:|:-:
 **Crude Grimsand**|33|10|10-40|Soul Sand
-## Associated Veins 
+## Associated Veins
 The following veins all include two types of block that generally have different weights
 ### Nether
 Blocks|Weights|Spawn Size|Spawn Tries|Height|Block Replaced
