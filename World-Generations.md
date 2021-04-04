@@ -1,4 +1,3 @@
-# World Generations
 Modpack added custom world generations. The following describes details of the world generations. Also, these world generations are all according to mineral veins 
 ## Normal Veins
 The following veins all include only one type of block
