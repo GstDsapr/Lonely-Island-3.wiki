@@ -1,6 +1,6 @@
 Modpack added custom world generations. The following describes details of the world generations. Also, these world generations are all according to mineral veins 
 <details>
-    <summary>目录</summary>
+    <summary>Contents</summary>
 
 * [Normal Veins](#Normal-Veins)
     * [Nether](#Nether)
