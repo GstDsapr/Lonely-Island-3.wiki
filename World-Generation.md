@@ -5,8 +5,6 @@ Modpack added custom world generations. The following describes details of the w
 以下的矿脉均只包含一种方块  
 The following veins all include only one type of block
 ### 地狱<br>Nether
-维度地狱中的世界生成  
-World generation in dimension Nether
 方块<br>Block|生成规模<br>Spawn Size|生成尝试次数<br>Spawn Tries|生成高度<br>Height|被替换方块<br>Block Replaced
 :-:|:-:|:-:|:-:|:-:
 **粗阴森沙<br>Crude Grimsand**|33|10|10-40|灵魂沙<br>Soul Sand
