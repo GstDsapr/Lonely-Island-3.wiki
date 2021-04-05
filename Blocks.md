@@ -16,8 +16,8 @@ Every Block has the following attributes: hardness, blast resistance, entities s
 
 Block|Hardness|Blast Resistance|Entities Spawnable|Gravity|Light Value|Passable|Replaceable|Tool|Level
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Terra Cube**|5.0|50.0|Yes|No|8|No|No|Pickaxe|3
 **Charged Certus Quartz Block**|5.0|6.0|Yes|No|0|No|No|Pickaxe|2
-**Void Rock**|3.0|3.0|Yes|No|0|No|No|Pickaxe|0
 **Crude Grimsand**|1.0|1.0|Yes|No|0|Yes|No|Shovel|0
 **Grimsand**|0.5|0.5|Yes|Yes|0|No|No|Shovel|0
+**Terra Cube**|5.0|50.0|Yes|No|8|No|No|Pickaxe|3
+**Void Rock**|3.0|3.0|Yes|No|0|No|No|Pickaxe|0
