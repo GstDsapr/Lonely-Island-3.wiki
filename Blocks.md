@@ -20,6 +20,8 @@ Block|H|B|S|G|V|P|R|T|L
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
 **Charged Certus Quartz Block**|5.0|6.0|Yes|No|0|No|No|P|2
 **Crude Grimsand**|1.0|1.0|Yes|No|0|Yes|No|S|0
+**Grimbricks**|4.0|12.0|Yes|No|0|No|No|P|0
+**Grimrack**|3.0|3.0|Yes|No|0|No|No|P|0
 **Grimsand**|0.5|0.5|Yes|Yes|0|No|No|S|0
 **Terra Cube**|5.0|50.0|Yes|No|8|No|No|P|3
 **Void Rock**|3.0|3.0|Yes|No|0|No|No|P|0
