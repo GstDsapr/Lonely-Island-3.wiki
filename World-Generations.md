@@ -13,7 +13,9 @@ The following veins all include only one type of block
 ### Nether
 Block|Spawn Size|Spawn Tries|Height|Block Replaced
 :-:|:-:|:-:|:-:|:-:
-**Crude Grimsand**|33|10|10-40|Soul Sand
+**Crude Grimsand**|64|24|Any|Soul Sand
+**Grimbricks**|8|16|Any|Nether Bricks
+**Grimrack**|8|32|Any|Netherrack
 ## Associated Veins
 The following veins all include two types of block that generally have different weights
 ### Nether
