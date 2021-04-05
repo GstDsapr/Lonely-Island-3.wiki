@@ -1,20 +1,20 @@
 This page descirbes blocks added by modpack  
 Every Block has the following attributes: hardness, blast resistance, entities spawnable, gravity, light value, passable, replaceable, tool and level.
-* **Hardness**: The hardness of this block
-* **Blast Resistance**: The blast resistance of this block
-* **Entities Spawnable**: Can entities be spawned on this block
-* **Gravity**: Is this block effected by gravity
-* **Light Value**: The light value of this block
-* **Passable**: Can players pass through this block
-* **Replaceable**: Can this block be directly replaced by another block
-* **Tool**: Tool required to break this block
-* **Level**: Tool level required to break this block
+* **Hardness(H)**: The hardness of this block
+* **Blast Resistance(B)**: The blast resistance of this block
+* **Entities Spawnable(S)**: Can entities be spawned on this block
+* **Gravity(G)**: Is this block effected by gravity
+* **Light Value(V)**: The light value of this block
+* **Passable(P)**: Can players pass through this block
+* **Replaceable(R)**: Can this block be directly replaced by another block
+* **Tool(T)**: Tool required to break this block
+* **Level(L)**: Tool level required to break this block
     * **0**: Any
     * **1**: The same as mining iron ores
     * **2**: The same as mining diamond ores
     * **3**: The same as mining obsidians
 
-Block|Hardness|Blast Resistance|Entities Spawnable|Gravity|Light Value|Passable|Replaceable|Tool|Level
+Block|H|B|S|G|V|P|R|T|L
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
 **Charged Certus Quartz Block**|5.0|6.0|Yes|No|0|No|No|Pickaxe|2
 **Crude Grimsand**|1.0|1.0|Yes|No|0|Yes|No|Shovel|0
