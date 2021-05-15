@@ -2,23 +2,29 @@ Modpack added custom world generations. The following describes details of the w
 <details>
     <summary>Contents</summary>
 
-* [Normal Veins](#Normal-Veins)
-    * [Nether](#Nether)
-* [Associated Veins](#Associated-Veins)
-    * [Nether](#Nether-1)
+* [The Beneath](#The-Beneath)
+    * [Minerals](#Minerals)
+* [The Nether](#The-Nether)
 </details>
 
-## Normal Veins
-The following veins all include only one type of block
-### Nether
-Block|Spawn Size|Spawn Tries|Height|Block Replaced
-:-:|:-:|:-:|:-:|:-:
-**Crude Grimsand**|64|24|Any|Soul Sand
-**Grimbricks**|8|16|Any|Nether Bricks
-**Grimrack**|8|32|Any|Netherrack
-## Associated Veins
-The following veins all include two types of block that generally have different weights
-### Nether
-Blocks|Weights|Spawn Size|Spawn Tries|Height|Block Replaced
-:-:|:-:|:-:|:-:|:-:|:-:|
+## The Beneath
+All the world generations in The Beneath are spawned by replacing the existing Abyss Stone, which is no longer reflected in the table
+### Minerals
+The height of all ores in The Beneath is 10-246, which is no longer reflected in the table
+Minerals|Weights|Spawn Size|Spawn Tries
+:-:|:-:|:-:|:-:
+**Antimony/Platinum**|95/5|8|8
+**Gold/Silver**|90/10|8|4
+**Iridium/Platinum**|40/60|8|2
+**Niobium/Iron**|80/20|8|12
+**Silver/Gold**|90/10|8|4
+**Titanium/Iron**|90/10|12|24
+**Vanadium**|-|16|8
+
+## The Nether
+Block|Weights|Spawn Size|Spawn Tries|Height|Block Replaced
+:-:|:-:|:-:|:-:|:-:|:-:
+**Crude Grimsand**|-|64|24|1-127|Soul Sand
+**Grimbricks**|-|8|16|1-127|Nether Bricks
+**Grimrack**|-|8|32|1-127|Netherrack
 **Void Rock / Crude Grimsand**|90/10|24|20|60-118|Netherrack
