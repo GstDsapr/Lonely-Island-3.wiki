@@ -1,4 +1,4 @@
-Modpack added custom world generations. The following describes details of the world generations. Also, these world generations are all according to mineral veins 
+Modpack added custom world generations. The following tables describes details of the world generations. Also, these world generations are all according to mineral veins 
 <details>
     <summary>Contents</summary>
 
