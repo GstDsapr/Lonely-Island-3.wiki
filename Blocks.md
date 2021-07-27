@@ -16,12 +16,17 @@ Every Block has the following attributes: hardness, blast resistance, entities s
     * **2**: The same as mining diamond ores
     * **3**: The same as mining obsidians
 
-Block|H|B|S|G|V|P|R|T|L
+Block<br>***Namespaced ID*** (if different from name)|H|B|S|G|V|P|R|T|L
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
+**Abyss Stone**|2.0|6.0|Yes|No|0|No|No|P|0
+**Calculation Module**|8.6|16.0|Yes|No|0|No|No|P|2
 **Charged Certus Quartz Block**|5.0|6.0|Yes|No|0|No|No|P|2
 **Crude Grimsand**|1.0|1.0|Yes|No|0|Yes|No|S|0
+**Engineering Module**|8.6|16.0|Yes|No|0|No|No|P|2
 **Grimbricks**|4.0|12.0|Yes|No|0|No|No|P|0
 **Grimrack**|3.0|3.0|Yes|No|0|No|No|P|0
 **Grimsand**|0.5|0.5|Yes|Yes|0|No|No|S|0
+**Ice**<br>***mineable_ice***|3.0|3.0|Yes|No|0|No|No|P|1
+**Logic Module**|8.6|16.0|Yes|No|0|No|No|P|2
 **Terra Cube**|5.0|50.0|Yes|No|8|No|No|P|3
 **Void Rock**|3.0|3.0|Yes|No|0|No|No|P|0
