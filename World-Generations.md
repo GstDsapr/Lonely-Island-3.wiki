@@ -4,6 +4,7 @@ Modpack added custom world generations. The following tables describe details of
 
 * [The Beneath](#The-Beneath)
     * [Minerals](#Minerals)
+    * [Others](#Others)
 * [The Nether](#The-Nether)
 </details>
 
@@ -20,6 +21,10 @@ Minerals|Weights|Spawn Size|Spawn Tries
 **Silver/Gold**|90/10|8|4
 **Titanium/Iron**|90/10|12|24
 **Vanadium**|-|16|8
+### Others
+Block|Weights|Spawn Size|Spawn Tries|Height
+:-:|:-:|:-:|:-:|:-:
+**Sky Stone**|-|36|16|17-65
 
 ## The Nether
 Block|Weights|Spawn Size|Spawn Tries|Height|Block Replaced
