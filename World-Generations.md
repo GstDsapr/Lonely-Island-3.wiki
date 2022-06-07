@@ -9,9 +9,9 @@ Modpack added custom world generations. The following tables describe details of
 </details>
 
 ## The Beneath
-All the world generations in The Beneath are spawned by replacing the existing Abyss Stone, which is no longer reflected in the table
+All the world generations in The Beneath are spawned by replacing the existing Abyss Stone, which is no longer contained in the table
 ### Minerals
-The height of all ores in The Beneath is 10-246, which is no longer reflected in the table
+The height of all ores in The Beneath is 10-246, which is no longer contained in the table
 Minerals|Weights|Spawn Size|Spawn Tries
 :-:|:-:|:-:|:-:
 **Antimony/Platinum**|95/5|8|8
