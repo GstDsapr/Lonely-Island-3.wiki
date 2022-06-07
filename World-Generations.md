@@ -14,6 +14,7 @@ All the world generations in The Beneath are spawned by replacing the existing A
 The height of all ores in The Beneath is 10-246, which is no longer contained in the table
 Minerals|Weights|Spawn Size|Spawn Tries
 :-:|:-:|:-:|:-:
+**Abyss Quartz**|-|8|1
 **Antimony/Platinum**|95/5|8|8
 **Gold/Silver**|90/10|8|4
 **Iridium/Platinum**|40/60|8|2
