@@ -1,8 +1,8 @@
 This page descirbes blocks added by modpack  
-Every Block has the following attributes: hardness, blast resistance, entities spawnable, gravity, light value, passable, replaceable, tool and level.
+Every Block has the following attributes: hardness, blast resistance, entities spawnability, gravity, light value, passable, replaceable, tool and level.
 * **Hardness(H)**: The hardness of this block
 * **Blast Resistance(B)**: The blast resistance of this block
-* **Entities Spawnable(S)**: Can entities be spawned on this block
+* **Entities Spawnability(S)**: Can entities be spawned on this block
 * **Gravity(G)**: Is this block effected by gravity
 * **Light Value(V)**: The light value of this block
 * **Passable(P)**: Can players pass through this block
